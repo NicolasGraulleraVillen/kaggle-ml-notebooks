@@ -6,7 +6,7 @@
 
 Los `.ipynb` se pueden ver en GitHub (clic en el archivo) o ejecutar en [Kaggle Notebooks](https://www.kaggle.com/) / Jupyter. Las rutas de datos (`/kaggle/input/...`) corresponden al entorno de Kaggle; en local hay que descargar el dataset de cada competición.
 
-Dependencias habituales: `pandas`, `numpy`, `scikit-learn`, `catboost`, `xgboost`, `optuna`, `matplotlib`, `seaborn`.
+Dependencias habituales: `pandas`, `numpy`, `scikit-learn`, `catboost`, `xgboost`, `matplotlib`, `seaborn`.
 
 ---
 
@@ -35,7 +35,7 @@ Dependencias habituales: `pandas`, `numpy`, `scikit-learn`, `catboost`, `xgboost
 
 **Enfoque:**
 - Análisis de asimetría y curtosis; sin transformaciones gaussianas (modelos de árboles).
-- **XGBoost** y **CatBoost**, validación **estratificada** (K-fold) y ajuste de hiperparámetros con **Optuna**.
+- Modelo final **CatBoost** con validación cruzada **estratificada** (5 folds); **XGBoost** como clasificador de validación adversarial train/test.
 - Ingeniería de variables de riesgo metabólico (p. ej. combinación de obesidad central y BMI).
 
 **Métricas:** OOF AUC **0,726**; mejor *private score* **0,693**.
@@ -53,6 +53,6 @@ Dependencias habituales: `pandas`, `numpy`, `scikit-learn`, `catboost`, `xgboost
 - Filtro de outliers extremos (`DBWT` &lt; 1000 g).
 - *Early stopping* sobre conjunto de validación.
 
-**Métrica:** RMSE aproximadamente **451–480 g**.
+**Métrica:** RMSE ≈ **480 g** en validación (notebook ejecutado); **492 g** en el test privado de Kaggle.
 
 
