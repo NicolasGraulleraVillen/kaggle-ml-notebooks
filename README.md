@@ -4,9 +4,9 @@ Tres competiciones de Kaggle resueltas con *gradient boosting*: dos de clasifica
 
 | Notebook | Problema | Datos | Enfoque | Resultado |
 |---|---|---|---|---|
-| [01 · Spaceship Titanic](01_spaceship_titanic.ipynb) | Clasificación binaria | Pasajeros (Kaggle) | CatBoost + ingeniería de variables (grupo por apellido) | Accuracy de validación ≈ 0,80–0,81 |
-| [02 · Diagnóstico de diabetes](02_diabetes_diagnosis.ipynb) | Clasificación binaria | 700.000 filas, 24 variables | CatBoost, CV estratificada (5 folds), validación adversarial con XGBoost | OOF AUC 0,726 · test privado 0,693 |
-| [03 · Peso al nacer](03_birth_weight.ipynb) | Regresión | Estadísticas vitales (EE. UU.) | CatBoost con nulos nativos, codificación cíclica de variables temporales, *early stopping* | RMSE ≈ 480 g en validación · 492 g en test privado |
+| [01 · Spaceship Titanic](ST_Nicolas_Victor_Graullera_Villen.ipynb) | Clasificación binaria | Pasajeros (Kaggle) | CatBoost + ingeniería de variables (grupo por apellido) | Accuracy de validación ≈ 0,80–0,81 |
+| [02 · Diagnóstico de diabetes](Nicolas_graullera_diabetes.ipynb) | Clasificación binaria | 700.000 filas, 24 variables | CatBoost, CV estratificada (5 folds), validación adversarial con XGBoost | OOF AUC 0,726 · test privado 0,693 |
+| [03 · Peso al nacer](BW_Nicolas_Victor_Graullera_Villen.ipynb) | Regresión | Estadísticas vitales (EE. UU.) | CatBoost con nulos nativos, codificación cíclica de variables temporales, *early stopping* | RMSE ≈ 480 g en validación · 492 g en test privado |
 
 ## Cómo abrirlos
 
