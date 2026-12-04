@@ -1,15 +1,19 @@
 # Notebooks de Machine Learning (Kaggle)
 
----
+Tres competiciones de Kaggle resueltas con *gradient boosting*: dos de clasificación y una de regresión. En las tres el modelo final es **CatBoost**, por su manejo nativo de variables categóricas y nulos.
+
+| Notebook | Problema | Datos | Enfoque | Resultado |
+|---|---|---|---|---|
+| [01 · Spaceship Titanic](01_spaceship_titanic.ipynb) | Clasificación binaria | Pasajeros (Kaggle) | CatBoost + ingeniería de variables (grupo por apellido) | Accuracy de validación ≈ 0,80–0,81 |
+| [02 · Diagnóstico de diabetes](02_diabetes_diagnosis.ipynb) | Clasificación binaria | 700.000 filas, 24 variables | CatBoost, CV estratificada (5 folds), validación adversarial con XGBoost | OOF AUC 0,726 · test privado 0,693 |
+| [03 · Peso al nacer](03_birth_weight.ipynb) | Regresión | Estadísticas vitales (EE. UU.) | CatBoost con nulos nativos, codificación cíclica de variables temporales, *early stopping* | RMSE ≈ 480 g en validación · 492 g en test privado |
 
 ## Cómo abrirlos
 
-Los `.ipynb` se pueden ver en GitHub (clic en el archivo) o ejecutar en [Kaggle Notebooks](https://www.kaggle.com/) / Jupyter. Las rutas de datos (`/kaggle/input/...`) corresponden al entorno de Kaggle; en local hay que descargar el dataset de cada competición.
+Los `.ipynb` se pueden ver en GitHub o ejecutar en Kaggle Notebooks / Jupyter. Las rutas de datos (`/kaggle/input/...`) son las del entorno de Kaggle; en local hay que descargar el dataset de cada competición.
 
-Dependencias habituales: `pandas`, `numpy`, `scikit-learn`, `catboost`, `xgboost`, `matplotlib`, `seaborn`.
-
----
-
+    pip install -r requirements.txt
+    
 ## 1. Clasificación binaria — Spaceship Titanic
 
 **Archivo:** [`ST_Nicolas_Victor_Graullera_Villen.ipynb`](ST_Nicolas_Victor_Graullera_Villen.ipynb)
